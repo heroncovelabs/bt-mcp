@@ -1,0 +1,15 @@
+{
+  "name": "bt-mcp",
+  "version": "0.1.0",
+  "description": "Universal open-source MCP hub connecting coding agents to Bittensor subnets",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.9"
+  }
+}
