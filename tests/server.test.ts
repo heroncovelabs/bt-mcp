@@ -178,7 +178,7 @@ describe("handleMcpRequest: tools/call results", () => {
   });
 
   it("defaults omitted arguments to an empty object", async () => {
-    const handler = vi.fn(() => "ok");
+    const handler = vi.fn((_args: Record<string, unknown>) => "ok");
     const handlers: ServerHandlers = { sn1_echo: tool("Echo", handler) };
     expect(await call(toolsCall(5, "sn1_echo"), handlers)).toEqual({
       jsonrpc: "2.0",
